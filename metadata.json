@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Interior Designer",
+  "description": "An application that uses generative AI to furnish and stage empty rooms from a photograph. Upload a picture of an empty room, provide a design prompt, and see a virtually staged version in seconds.",
+  "requestFramePermissions": []
+}
